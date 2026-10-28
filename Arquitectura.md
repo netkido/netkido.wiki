@@ -1,3 +1,5 @@
+**Español** · [English](Architecture)
+
 ```
  Sede A                                                                     Sede B
  PCs 192.168.10.0/24                                                        PCs 192.168.20.0/24

@@ -1,3 +1,5 @@
+**Español** · [English](Tested-hardware)
+
 Equipos que la comunidad ha usado como **router de sede**. Si has probado otro, añádelo (o cuéntalo en [Discussions → Show and tell](https://github.com/netkido/netkido/discussions/categories/show-and-tell)) con el sistema, el kernel y el caudal que mediste.
 
 ## Qué buscar

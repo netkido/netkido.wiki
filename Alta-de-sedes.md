@@ -1,3 +1,5 @@
+**Español** · [English](Adding-sites)
+
 Cada sede necesita un equipo Linux que haga de **router de su red local**: el agente de Netkido monta en él el túnel con el hub, la LAN de la sede (puente `nklan`), el DHCP y las rutas hacia las demás sedes.
 
 ## El equipo de la sede

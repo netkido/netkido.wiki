@@ -1,3 +1,5 @@
+**Español** · [English](Troubleshooting)
+
 Antes de nada: `sudo netkido site list` en el servidor y `sudo netkido-agent status` en la sede. Si abres una pregunta en Discussions, pega también los logs **sin claves, secretos ni IP públicas**.
 
 | Dónde | Logs |

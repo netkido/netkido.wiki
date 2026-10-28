@@ -1,3 +1,5 @@
+**Español** · [English](Netkido-command)
+
 Se ejecuta en el servidor como root (`sudo netkido …`). `netkido --help` y `netkido site --help` muestran la ayuda.
 
 `<sede>` puede ser el nombre («Oficina Madrid»), su versión corta («oficina-madrid») o su identificador.
