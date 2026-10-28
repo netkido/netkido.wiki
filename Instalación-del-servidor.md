@@ -1,4 +1,4 @@
-El servidor hace de **hub**: todas las sedes se conectan a él por WireGuard y él reparte las rutas entre ellas con BGP EVPN. Tiene además un servicio HTTPS (`netkido serve`) para instalar y gestionar las sedes. No hay panel web: todo se hace con el comando [[Comando netkido]].
+El servidor hace de **hub**: todas las sedes se conectan a él por WireGuard y él reparte las rutas entre ellas con BGP EVPN. Tiene además un servicio HTTPS (`netkido serve`) para instalar y gestionar las sedes. No hay panel web: todo se hace con el comando [[Comando netkido|netkido]].
 
 ## Requisitos
 
